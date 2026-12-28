@@ -6,6 +6,7 @@
 - Browser Kits: prepared locally; see the site's browser-kits INDEX.md
 
 ## Newly live
+- **Peerlist** — https://peerlist.io/nbkdevs/project/emergency-water-extraction-planner — Live -> https://waterdamageseagoville.com/
 - **VS Code Marketplace** — https://marketplace.visualstudio.com/items?itemName=nbkdevs.restoration-cost-estimator -> https://waterdamageseagoville.com/pricing/
 
 ## Auto-mirrors (site link verified)
@@ -21,3 +22,4 @@
 
 ## Pending Review
 - **Firefox Add-ons** — https://addons.mozilla.org/en-US/firefox/addon/mold-growth-risk-calculator/ — Pending Review. Homepage and support set to site homepage.
+- **Product Hunt** — https://www.producthunt.com/products/emergency-water-extraction-planner — Pending Review. Scheduled for Dec 31, 2026 at 1:01 PM PKT.
