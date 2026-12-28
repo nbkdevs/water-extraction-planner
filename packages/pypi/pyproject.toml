@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "water-extraction-planner"
+version = "1.0.0"
+description = "Estimate standing water volume, pump capacity, extraction hours, and baseline drying equipment."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "nbkdevs" }]
+requires-python = ">=3.9"
+keywords = ["water-damage", "extraction", "restoration", "flood-cleanup"]
+
+[project.urls]
+Homepage = "https://waterdamageseagoville.com/"
+Repository = "https://github.com/nbkdevs/water-extraction-planner"
+
+[project.scripts]
+water-extraction-planner = "water_extraction_planner.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
