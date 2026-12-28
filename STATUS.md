@@ -18,3 +18,6 @@
 - **deps.dev** — https://deps.dev/npm/water-extraction-planner/1.0.0 -> https://waterdamageseagoville.com/
 - **ecosyste.ms** — not logged: the package page does not show the site link.
 - **Context7** — Skipped. Repo-based Context7 pages drop the site link; needs llms.txt on the site.
+
+## Pending Review
+- **Firefox Add-ons** — https://addons.mozilla.org/en-US/firefox/addon/mold-growth-risk-calculator/ — Pending Review. Homepage and support set to site homepage.
