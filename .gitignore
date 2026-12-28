@@ -6,3 +6,9 @@ target/
 .dart_tool/
 *.gem
 .DS_Store
+
+*.vsix
+*.zip
+*.apk
+dist/
+build/
