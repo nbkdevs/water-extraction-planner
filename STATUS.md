@@ -4,3 +4,17 @@
 - Live (7): npm, crates.io, pub.dev, RubyGems, Docker Hub, Hugging Face Space, ClawHub
 - Rate-limited: GitHub (5 repos, still blocked on retry at 4:37 PM PKT), PyPI (429, still 429 on retry at 4:36 PM PKT)
 - Browser Kits: prepared locally; see the site's browser-kits INDEX.md
+
+## Newly live
+- **VS Code Marketplace** — https://marketplace.visualstudio.com/items?itemName=nbkdevs.restoration-cost-estimator -> https://waterdamageseagoville.com/pricing/
+
+## Auto-mirrors (site link verified)
+- **docs.rs** — https://docs.rs/crate/restoration-cost-estimator/latest -> https://waterdamageseagoville.com/pricing/
+- **UNPKG** — https://app.unpkg.com/water-extraction-planner@1.0.0 -> https://waterdamageseagoville.com/
+- **jsDelivr** — https://www.jsdelivr.com/package/npm/water-extraction-planner -> https://waterdamageseagoville.com/
+- **npm.io** — https://npm.io/package/water-extraction-planner -> https://waterdamageseagoville.com/
+- **npmx.dev** — https://npmx.dev/package/water-extraction-planner -> https://waterdamageseagoville.com/
+- **PkgStats** — https://pkgstats.com/pkg:water-extraction-planner -> https://waterdamageseagoville.com/
+- **deps.dev** — https://deps.dev/npm/water-extraction-planner/1.0.0 -> https://waterdamageseagoville.com/
+- **ecosyste.ms** — not logged: the package page does not show the site link.
+- **Context7** — Skipped. Repo-based Context7 pages drop the site link; needs llms.txt on the site.
