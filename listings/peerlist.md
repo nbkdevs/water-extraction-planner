@@ -1,7 +1,8 @@
 # Peerlist Listing — Emergency Water Extraction Planner
 
 - **Title:** Emergency Water Extraction Planner
-- **Tagline:** Open-source standing water volume, pump sizing & drying gear calculator
+- **Tagline:** Estimate gallons, pump-out time and drying equipment for flooded rooms
 - **Project URL:** https://waterdamageseagoville.com/
 - **GitHub URL:** https://github.com/nbkdevs/water-extraction-planner
-- **Description:** Computes standing water gallons, floor weight load, extraction pump tier, pump-out duration, and IICRC-style drying gear counts. Zero-dependency JS (npm) and Python (PyPI) packages. Related: [Flood Cleanup Supplies Calculator](https://github.com/nbkdevs/flood-cleanup-supplies). Estimates and triage steps are for general informational and planning guidance only. They are not a substitute for an on-site professional inspection, make no health or medical claims, and do not guarantee insurance coverage.
+- **Images:** `listings/peerlist-1-overview.png`, `listings/peerlist-2-scenario.png` (1200x750)
+- **Description:** Add flooded rooms by size, water depth, floor type and water category to estimate extractable gallons, water weight, pump-out time, pump tier, air movers, dehumidifier capacity and circuit needs, with safety notes. Works in the browser with no sign-up; also available as npm and PyPI packages. Related: [Mold Growth Risk Calculator](https://github.com/nbkdevs/mold-growth-risk). Informational estimate only.

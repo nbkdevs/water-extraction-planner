@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emergency Water Extraction Planner</title>
+<link rel="stylesheet" href="style.css">
+<style>:root{--accent:#0369a1;--accent-soft:#e5f2fa;--ink:#0c2233}
+.room-row{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px 10px;padding:10px 0}
+.room-row label{display:flex;flex-direction:column;gap:3px;font-size:11.5px;font-weight:600;color:#5b6b7a}
+.room-row .nmrow{grid-column:1/-1;display:flex;gap:8px;align-items:end}
+.room-row .nmrow label{flex:1}
+</style>
+</head>
+<body>
+<header class="top"><div class="logo">EX</div><div><h1>Emergency Water Extraction Planner</h1><div class="sub">Gallons to remove · pump-out time · air movers · dehumidifiers · circuits</div></div></header>
+<main>
+  <section class="card">
+    <h2>Affected rooms</h2>
+    <p class="hint">Measure length and width, and the standing water depth. Add each flooded room.</p>
+    <div id="rooms"></div>
+    <div class="actions"><button class="btn small" type="button" id="addRoom">+ Add room</button><button class="btn ghost small" type="button" id="resetRooms">Reset</button></div>
+  </section>
+  <section class="card" id="results" aria-live="polite"></section>
+</main>
+<footer>Emergency help for homeowners: <a href="https://waterdamageseagoville.com/">water damage restoration Seagoville</a>. Informational estimate only; not a substitute for an on-site professional inspection.</footer>
+<script src="calc.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
