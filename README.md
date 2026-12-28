@@ -1,25 +1,27 @@
 # Emergency Water Extraction Planner
 
-Estimate standing water volume, water load weight on subfloors, recommended extraction pump tier, pump-out time, and baseline drying setup from room dimensions, water depth, flooring surface, and water category.
+Open-source JavaScript (npm) and Python (PyPI) library + CLI for estimating standing water volume, surface retention, pump capacity tier, extraction hours, electrical amp draw, and IICRC S500-style baseline drying equipment.
 
-Built for homeowners and property managers planning [water damage restoration Seagoville](https://waterdamageseagoville.com/).
+Part of the [water damage restoration Seagoville](https://waterdamageseagoville.com/) homeowner and technician toolkit.
 
-## Engineering & Formula Basis
-- **Standing volume**: `area_sq_ft * (depth_in / 12) * 7.48052` US gallons plus saturated porous retention (~0.35 gal/sq ft for carpet + pad).
-- **Floor load weight**: `total_gallons * 8.3454` lbs.
-- **Equipment tiering**: Portable wet/dry extractor (<150 gal), submersible utility pump + weighted extraction (150–800 gal), or high-capacity trash/submersible pump + truck-mount extractor (>800 gal or Category 3).
-- **Baseline drying gear (IICRC S500-style rule of thumb)**: 1 high-velocity air mover per 60 sq ft (min 2) and 1 LGR dehumidifier per 1,100 cu ft.
+## Formula Basis
 
-> **Disclaimer:** Estimates and triage steps are for general informational and planning guidance only. They are not a substitute for an on-site professional inspection, make no health or medical claims, and do not guarantee insurance coverage.
+- **Volume & Weight:** `area_sq_ft × (depth_in / 12) × 7.48052 gal/ft³`, `8.3454 lb/gal`, `3.78541 L/gal`
+- **Surface Retention:** 0.02 gal/ft² (tile) to 0.35 gal/ft² (carpet + pad)
+- **Drying Gear:** Baseline 1 air mover per ~55 sq ft of wet floor area, dehumidifier AHAM pints/day scaled by room volume and water class, and 80% 15A circuit amp-draw check
 
-## Packages & Listings
+## Packages & Mirrors
+
 - **npm**: `water-extraction-planner` (`packages/npm/`)
 - **PyPI**: `water-extraction-planner` (`packages/pypi/`)
-- **Product Hunt**: `listings/product-hunt.md`
-- **Peerlist**: `listings/peerlist.md`
+- **GitLab Mirror**: `README-gitlab.md`
+- **Product Hunt & Peerlist Listings**: `listings/`
 
-## Related Seagoville Water Damage Tools
+## Companion Tools
+
 - [Mold Growth Risk Calculator](https://github.com/nbkdevs/mold-growth-risk)
 - [Water Damage Restoration Cost Estimator](https://github.com/nbkdevs/restoration-cost-estimator)
 - [Flood Cleanup Supplies Calculator](https://github.com/nbkdevs/flood-cleanup-supplies)
 - [Sewer Backup Triage Assistant](https://github.com/nbkdevs/sewer-backup-triage)
+
+*General guidance and informational estimates only. Makes no health claims or insurance coverage promises and is not a substitute for an on-site professional inspection.*

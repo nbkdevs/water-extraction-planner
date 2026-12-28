@@ -1,27 +1,40 @@
 {
   "name": "water-extraction-planner",
   "version": "1.0.0",
-  "description": "Calculate standing water volume, pump capacity, extraction hours, and baseline drying equipment from room dimensions and water depth.",
+  "description": "Calculate standing water volume, pump capacity, extraction hours, electrical draw, and baseline drying equipment from room dimensions and water depth.",
   "type": "module",
   "main": "src/index.js",
+  "types": "types/index.d.ts",
   "bin": {
     "water-extraction-planner": "bin/cli.js"
   },
+  "files": [
+    "src",
+    "bin",
+    "types",
+    "README.md",
+    "LICENSE"
+  ],
   "scripts": {
     "test": "node --test test/index.test.js"
   },
   "keywords": [
     "water-damage",
     "water-extraction",
-    "flood-cleanup",
     "restoration",
-    "pump-calculator"
+    "flood-cleanup",
+    "dehumidifier",
+    "iicrc"
   ],
   "author": "nbkdevs",
   "license": "MIT",
   "homepage": "https://waterdamageseagoville.com/",
   "repository": {
     "type": "git",
-    "url": "https://github.com/nbkdevs/water-extraction-planner.git"
+    "url": "https://github.com/nbkdevs/water-extraction-planner.git",
+    "directory": "packages/npm"
+  },
+  "engines": {
+    "node": ">=18.0.0"
   }
 }

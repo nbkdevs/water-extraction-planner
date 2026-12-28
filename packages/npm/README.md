@@ -1,18 +1,46 @@
 # water-extraction-planner
 
-Estimate standing water volume (gallons & liters), floor weight load, extraction pump tier, pump-out hours, and baseline drying equipment from room dimensions and water depth.
+Calculate standing water volume (gallons and liters), water weight, pump capacity tier, extraction hours, electrical amp draw, and baseline drying equipment (air movers + AHAM dehumidifier capacity) from room dimensions and water depth.
 
-Part of the open-source toolkit for [water damage restoration Seagoville](https://waterdamageseagoville.com/).
+Built alongside [water damage restoration Seagoville](https://waterdamageseagoville.com/) planning resources.
 
-## Install & Usage
+## Install
 
 ```bash
 npm install water-extraction-planner
-water-extraction-planner --length 20 --width 15 --depth 2 --surface carpet --category 1
 ```
 
+## Usage
+
+```js
+import { planWaterExtraction } from "water-extraction-planner";
+
+const plan = planWaterExtraction({
+  lengthFt: 20,
+  widthFt: 15,
+  depthInches: 2.5,
+  surface: "carpet",
+  category: 2
+});
+console.log(plan.totalExtractableGallons, plan.equipment);
+```
+
+## CLI
+
+```bash
+npx water-extraction-planner --length 20 --width 15 --depth 2.5 --surface carpet --category 2
+npx water-extraction-planner --help
+```
+
+## Formula Basis
+
+- **Standing water:** `area_sq_ft * (depth_in / 12) * 7.48052 gal/cu ft` (8.3454 lb/gal)
+- **Surface retention:** 0.02–0.35 gal/sq ft depending on tile, concrete, hardwood, or carpet+pad
+- **Drying gear:** IICRC S500-style baseline of 1 air mover per ~55 sq ft of wet floor area and dehumidifier AHAM pints/day scaled by room cubic volume and water class
+
 ## Links
+
 - [GitHub Repository](https://github.com/nbkdevs/water-extraction-planner)
 - [Mold Growth Risk Calculator](https://github.com/nbkdevs/mold-growth-risk)
 
-> **Disclaimer:** Estimates and triage steps are for general informational and planning guidance only. They are not a substitute for an on-site professional inspection, make no health or medical claims, and do not guarantee insurance coverage.
+*Informational estimate only. Not a substitute for an on-site professional inspection.*
