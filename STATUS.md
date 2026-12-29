@@ -2,10 +2,12 @@
 
 - Tracking Sheet: https://docs.google.com/spreadsheets/d/1dTgSDs7LZ8fT-sVjCBIJjT0NJg4a9buyd6H4OjLRA1g/edit
 - Live (7): npm, crates.io, pub.dev, RubyGems, Docker Hub, Hugging Face Space, ClawHub
-- Rate-limited: GitHub (5 repos, still blocked on retry at 4:37 PM PKT), PyPI (429, still 429 on retry at 4:36 PM PKT)
+- GitHub: https://github.com/nbkdevs/water-extraction-planner is live since Dec 29, 2026. Remaining (4): mold-growth-risk, restoration-cost-estimator, flood-cleanup-supplies, sewer-backup-triage.
+- Rate-limited: GitHub (remaining 4 repos), PyPI (429 on retry at 3:58 PM PKT Dec 29, 2026)
 - Browser Kits: prepared locally; see the site's browser-kits INDEX.md
 
 ## Newly live
+- **GitHub** — https://github.com/nbkdevs/water-extraction-planner — Live -> https://waterdamageseagoville.com/
 - **Peerlist** — https://peerlist.io/nbkdevs/project/emergency-water-extraction-planner — Live -> https://waterdamageseagoville.com/
 - **VS Code Marketplace** — https://marketplace.visualstudio.com/items?itemName=nbkdevs.restoration-cost-estimator -> https://waterdamageseagoville.com/pricing/
 
