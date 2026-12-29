@@ -2,10 +2,12 @@
 
 - Tracking Sheet: https://docs.google.com/spreadsheets/d/1dTgSDs7LZ8fT-sVjCBIJjT0NJg4a9buyd6H4OjLRA1g/edit
 - Live (8): npm, PyPI, crates.io, pub.dev, RubyGems, Docker Hub, Hugging Face Space, ClawHub
-- GitHub: https://github.com/nbkdevs/water-extraction-planner, https://github.com/nbkdevs/mold-growth-risk and https://github.com/nbkdevs/restoration-cost-estimator are live since Dec 29, 2026. Remaining (2): flood-cleanup-supplies, sewer-backup-triage.
+- GitHub: https://github.com/nbkdevs/water-extraction-planner, https://github.com/nbkdevs/mold-growth-risk, https://github.com/nbkdevs/restoration-cost-estimator, https://github.com/nbkdevs/flood-cleanup-supplies and https://github.com/nbkdevs/sewer-backup-triage are live since Dec 29, 2026. Remaining (0).
 - Browser Kits: prepared locally; see the site's browser-kits INDEX.md
 
 ## Newly live
+- **GitHub** — https://github.com/nbkdevs/flood-cleanup-supplies — Live -> https://waterdamageseagoville.com/service/flood-cleanup/ (tag v1.0.0)
+- **GitHub** — https://github.com/nbkdevs/sewer-backup-triage — Live -> https://waterdamageseagoville.com/
 - **GitHub** — https://github.com/nbkdevs/water-extraction-planner — Live -> https://waterdamageseagoville.com/
 - **GitHub** — https://github.com/nbkdevs/mold-growth-risk — Live -> https://waterdamageseagoville.com/
 - **GitHub** — https://github.com/nbkdevs/restoration-cost-estimator — Live -> https://waterdamageseagoville.com/pricing/
