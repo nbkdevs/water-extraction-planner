@@ -14,6 +14,11 @@
 - **PyPI** — https://pypi.org/project/water-extraction-planner/ — Live -> https://waterdamageseagoville.com/
 - **Peerlist** — https://peerlist.io/nbkdevs/project/emergency-water-extraction-planner — Live -> https://waterdamageseagoville.com/
 - **VS Code Marketplace** — https://marketplace.visualstudio.com/items?itemName=nbkdevs.restoration-cost-estimator -> https://waterdamageseagoville.com/pricing/
+- **SourceForge** — https://sourceforge.net/projects/flood-cleanup-supplies/ — Live -> https://waterdamageseagoville.com/service/flood-cleanup/
+- **GitLab** — https://gitlab.com/nbkdevs/water-extraction-planner — Live -> https://waterdamageseagoville.com/
+- **Bitbucket** — https://bitbucket.org/nbkdevs/mold-growth-risk — Live -> https://waterdamageseagoville.com/
+- **Codeberg** — https://codeberg.org/nbkdevs/restoration-cost-estimator — Live -> https://waterdamageseagoville.com/pricing/
+- **Packagist** — https://packagist.org/packages/seagovillerestoration/flood-cleanup-supplies — Live -> https://waterdamageseagoville.com/service/flood-cleanup/
 
 ## Auto-mirrors (site link verified)
 - **docs.rs** — https://docs.rs/crate/restoration-cost-estimator/latest -> https://waterdamageseagoville.com/pricing/
