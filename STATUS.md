@@ -19,6 +19,8 @@
 - **Bitbucket** — https://bitbucket.org/nbkdevs/mold-growth-risk — Live -> https://waterdamageseagoville.com/
 - **Codeberg** — https://codeberg.org/nbkdevs/restoration-cost-estimator — Live -> https://waterdamageseagoville.com/pricing/
 - **Packagist** — https://packagist.org/packages/seagovillerestoration/flood-cleanup-supplies — Live -> https://waterdamageseagoville.com/service/flood-cleanup/
+- **Edge Add-ons** — https://microsoftedge.microsoft.com/addons/detail/hnahfhlfolhapcbjdeajiiibeipkbcjl — Live (verified Dec 31, 2026). Privacy link to /privacy/.
+- **Amazon Appstore** — Damp Room Mold Outlook — https://www.amazon.com/dp/B0HY3PRVMK — Live (verified Dec 31, 2026). -> https://waterdamageseagoville.com/
 
 ## Auto-mirrors (site link verified)
 - **docs.rs** — https://docs.rs/crate/restoration-cost-estimator/latest -> https://waterdamageseagoville.com/pricing/
@@ -32,10 +34,8 @@
 - **Context7** — Skipped. Repo-based Context7 pages drop the site link; needs llms.txt on the site.
 
 ## Pending Review
-- **Amazon Appstore** — Damp Room Mold Outlook — Pending Review (no ASIN yet); website https://waterdamageseagoville.com/, privacy /privacy/
 - **Firefox Add-ons** — https://addons.mozilla.org/en-US/firefox/addon/mold-growth-risk-calculator/ — Pending Review. Homepage and support set to site homepage.
 - **Product Hunt** — https://www.producthunt.com/products/emergency-water-extraction-planner — Pending Review. Scheduled for Dec 31, 2026 at 1:01 PM PKT.
-- **Edge Add-ons** — https://microsoftedge.microsoft.com/addons/detail/hnahfhlfolhapcbjdeajiiibeipkbcjl — Pending Review. Privacy link to /privacy/; public URL works after approval
 
 ## Skipped
 - **Chrome Web Store theme** — Skipped. Skipped; Chrome themes are not relevant enough
